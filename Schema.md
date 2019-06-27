@@ -20,16 +20,16 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| `id  `            | integer   | not null, primary key |
-| `description`     | text      | not null              |
-| `category_id`     | integer   | not null              |
-| `user_id`         | integer   | not null              |
-| `tasker_id`       | integer   | not null              |
-| `location`        | string    | not null              |
-| `created_at`      | datetime  | not null              |
-| `updated_at`      | datetime  | not null              |
-| `completed`       | boolean   | default: false        |
-| `vehicle_required | boolean | default: false      |
+| `id  `             | integer   | not null, primary key |
+| `description`      | text      | not null              |
+| `category_id`      | integer   | not null              |
+| `user_id`          | integer   | not null              |
+| `tasker_id`        | integer   | not null              |
+| `location`         | string    | not null              |
+| `created_at`       | datetime  | not null              |
+| `updated_at`       | datetime  | not null              |
+| `completed`        | boolean   | default: false        |
+| `vehicle_required` | boolean   | default: false      |
 
 ## `categories`
 
