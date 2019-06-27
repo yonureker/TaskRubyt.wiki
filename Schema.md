@@ -14,7 +14,7 @@
 | `is_rabbit`       | boolean   | not null, default :false   |
 | `hourly_rate`      | integer   |                            |
 | `has_vehicle`     | boolean   | default: false            |
-| `tasker_description` | string |                            |
+| `tasker_description` | text |                            |
 
 ## `tasks`
 
@@ -25,6 +25,7 @@
 | `category_id` | integer   | not null              |
 | `user_id`     | integer   | not null              |
 | `tasker_id`   | integer   | not null              |
+| `location`    | string    | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 | `completed`   | boolean   | default: false        |
@@ -34,6 +35,6 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id  `        | integer   | not null, primary key |
-| `name`        | text      | not null              |
+| `name`        | string    | not null              |
 
 
