@@ -12,4 +12,4 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 | `is_rabbit`       | boolean   | not null, default :false   |
-| `hourly_rate      | integer   |                            |
+| `hourly_rate`      | integer   |                            |
