@@ -14,6 +14,7 @@
 | `is_rabbit`       | boolean   | not null, default :false   |
 | `hourly_rate`      | integer   |                            |
 | `has_vehicle`     | boolean   | default: false            |
+| `tasker_description | string |                            |
 
 ## `tasks`
 
