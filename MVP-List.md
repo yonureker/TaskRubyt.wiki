@@ -1,0 +1,8 @@
+MVPs for Taskrubyt!
+
+* Choose a task
+* Provide task details
+* Select price & confirm
+* Get assigned a tasker
+* **Bonus: Become a Tasker**
+* **Bonus: Fake Payment & Billing**
