@@ -31,8 +31,8 @@
 | `completed`        | boolean   | default: false        |
 | `vehicle_required` | boolean   | default: false      |
 
-`user_id`, `tasker_id` references `users`
-`category_id` references `categories`
+* `user_id`, `tasker_id` references `users`
+* `category_id` references `categories`
 
 ## `categories`
 
