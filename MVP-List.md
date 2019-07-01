@@ -17,7 +17,7 @@ TaskRubyt, a TaskRabbit clone is a task management network that allows users to 
 * Users can fill out a form with task details:
 * Form will include, task location(possible google API integration), vehicle requirement & task description field.
 
-## 5. Select price & confirm: (07/08/19, 2 days)
+### 5. Select price & confirm: (07/08/19, 2 days)
 * User can select date, time and a tasker for the task.
 
 ### 6. Get assigned a tasker: (07/10/19, 2 days)
