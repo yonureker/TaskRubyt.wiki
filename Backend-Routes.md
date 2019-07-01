@@ -18,10 +18,10 @@
 
 ### `tasks`
 
-* GET /api/tasks - returns all tasks
-* GET /api/tasks/:id - returns a task
-* POST /api/tasks - creates a task
-* DELETE /api/tasks/:id - removes(cancel) a task
+* `GET /api/tasks` - returns all tasks
+* `GET /api/tasks/:id` - returns a task
+* `POST /api/tasks` - creates a task
+* `DELETE /api/tasks/:id` - removes(cancel) a task
 
 
 
