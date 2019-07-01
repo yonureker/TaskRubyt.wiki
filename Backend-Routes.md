@@ -8,3 +8,5 @@
 
 ### users
 
+* > POST /api/users 
+
