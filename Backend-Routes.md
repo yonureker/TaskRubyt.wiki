@@ -8,5 +8,5 @@
 
 ### users
 
-* > POST /api/users 
+* `POST /api/users`
 
