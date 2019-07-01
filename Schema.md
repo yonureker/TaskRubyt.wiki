@@ -30,6 +30,8 @@
 | `updated_at`       | datetime  | not null              |
 | `completed`        | boolean   | default: false        |
 | `vehicle_required` | boolean   | default: false      |
+| `task_date`        | date      | not null            |
+| `task_start_time`  | time      | not null            |
 
 * `user_id`, `tasker_id` references `users`
 * `category_id` references `categories`
