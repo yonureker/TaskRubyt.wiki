@@ -9,7 +9,9 @@
         tasker_id: 4,
         location: "825 Battery St., San Francisco, CA, 94111",
         vehicle_required: false,
-        completed: false
+        completed: false,
+        task_date: 2019-09-01,
+        task_time: 13:00:00
       },
       2: {
         id: 2,
@@ -20,6 +22,8 @@
         location: "505 Sansome St., San Francisco, CA, 94111",
         vehicle_required: true,
         completed: false
+        task_date: 2019-07-30
+        task_time: 15:30:00
       }
     },
     users: {
