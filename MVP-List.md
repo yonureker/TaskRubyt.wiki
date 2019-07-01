@@ -1,3 +1,5 @@
+Welcome to TaskRubyt!
+
 TaskRubyt, a TaskRabbit clone is a task management network that allows users to hire taskers to tackle their home projects.
 
 ### 1. Hosting on Heroku (07/03/19)
