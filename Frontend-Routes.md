@@ -1,7 +1,7 @@
 Frontend components are organized as follows:
 
 * `Root`
-* * `App`
+..* `App`
 * * * `Navbar`
 * * * `MainPage`
 * * * `Footer`
