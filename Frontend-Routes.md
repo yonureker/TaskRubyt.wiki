@@ -19,3 +19,9 @@ The following routes, defined in App, will render components between NavBar and 
   * `TaskSearch`
   * `TasksIndex`
 
+* `/task` - To be updated
+  * TaskForm /task/form
+  * Recommendations /task/recommendations
+
+
+
