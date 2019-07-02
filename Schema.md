@@ -2,7 +2,7 @@
 
 * Includes both taskers and clients.
 
-| column name     | data type | details                   |
+| columnName     | dataType | details                   |
 |-----------------|-----------|---------------------------|
 | `id`                 | integer   | not null, primary key      |
 | `email`              | string    | not null, indexed, unique  |
@@ -18,25 +18,30 @@
 | `has_vehicle`        | boolean   | default: false             |
 | `tasker_description` | text      |                            |
 
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
 ## `tasks`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| `id  `             | integer   | not null, primary key |
-| `description`      | text      | not null              |
-| `category_id`      | integer   | not null              |
-| `user_id`          | integer   | not null              |
-| `tasker_id`        | integer   | not null              |
-| `location`         | string    | not null              |
-| `created_at`       | datetime  | not null              |
-| `updated_at`       | datetime  | not null              |
-| `completed`        | boolean   | default: false        |
-| `vehicle_required` | boolean   | default: false      |
-| `task_date`        | date      | not null            |
-| `task_start_time`  | time      | not null            |
+| `id  `             | integer   | not null, primary key              |
+| `description`      | text      | not null                           |
+| `category_id`      | integer   | not null, indexed, foreign_key     |
+| `user_id`          | integer   | not null, indexed, foreign_key     |
+| `tasker_id`        | integer   | not null, indexed, foreign_key     |
+| `location`         | string    | not null                           |
+| `created_at`       | datetime  | not null                           |
+| `updated_at`       | datetime  | not null                           |
+| `completed`        | boolean   | default: false                     |
+| `vehicle_required` | boolean   | default: false                     |
+| `task_date`        | date      | not null                           |
+| `task_start_time`  | time      | not null                           |
 
-* `user_id`, `tasker_id` references `users`
+* index on `category_id`, foreign key 
 * `category_id` references `categories`
+* index on `user_id` and `tasker_id`, foreign keys
+* `user_id` and `tasker_id` references `users`
 
 ## `categories`
 
@@ -44,5 +49,4 @@
 |-------------|-----------|-----------------------|
 | `id  `        | integer   | not null, primary key |
 | `name`        | string    | not null              |
-
 
