@@ -2,20 +2,20 @@ Frontend components are organized as follows:
 
 * `Root`
   * `App`
-* * * `Navbar`
-* * * `MainPage`
-* * * `Footer`
+    * `Navbar`
+    * `MainPage`
+    * `Footer`
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * `/`
-* * `Splash`
+  * `Splash`
 * `/login`
-* * `SessionForm`
+  * `SessionForm`
 * `/signup`
-* * `SessionForm`
+  * `SessionForm`
 
 * `/dashboard`
-* * `TaskSearch`
-* * `TasksIndex`
+  * `TaskSearch`
+  * `TasksIndex`
 
