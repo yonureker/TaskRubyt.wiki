@@ -16,8 +16,8 @@ The following routes, defined in App, will render components between NavBar and 
 * * `SessionForm`
 
 * `/dashboard`
-* * TaskSearch
-* * TasksIndex
+* * `TaskSearch`
+* * `TasksIndex`
 
 * `/login` - login user
 * `/signup` - signup user
