@@ -2,7 +2,7 @@
 
 * Includes both taskers and clients.
 
-| columnName     | dataType | details                   |
+| column ame     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`                 | integer   | not null, primary key      |
 | `email`              | string    | not null, indexed, unique  |
