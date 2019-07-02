@@ -4,54 +4,50 @@
       1: {
         id: 1,
         description: "Need help with cleaning both bathrooms. Make sure to scrub the bathtub!"
-        category_id: 1,
-        user_id: 17,
-        tasker_id: 4,
+        categoryId: 1,
+        userId: 17,
+        taskerId: 4,
         location: "825 Battery St., San Francisco, CA, 94111",
-        vehicle_required: false,
+        vehicleRequired: false,
         completed: false,
-        task_date: 2019-09-01,
-        task_time: 13:00:00
+        taskDate: 2019-09-01,
+        taskTime: 13:00:00
       },
       2: {
         id: 2,
         description: "Need to move 45-50 boxes filled with merchandise. "
-        category_id: 4,
-        user_id: 19,
-        tasker_id: 5,
+        categoryId: 4,
+        userId: 19,
+        taskerId: 5,
         location: "505 Sansome St., San Francisco, CA, 94111",
-        vehicle_required: true,
+        vehicleRequired: true,
         completed: false
-        task_date: 2019-07-30
-        task_time: 15:30:00
+        taskDate: 2019-07-30
+        taskTime: 15:30:00
       }
     },
     users: {
       19: {
         id: 19,
         email: "ddrogba@gmail.com",
-        first_name: "Didier",
-        last_name: "Drogba",
-        zip_code: 94111,
-        is_rabbit: false,
-        hourly_rate: null,
-        has_vehicle: false,
-        tasker_description: null,
-        user_task_ids: [2],
-        tasker_task_ids: []
+        firstName: "Didier",
+        lastName: "Drogba",
+        zipCode: 94111,
+        isRabbit: false,
+        hourlyRate: null,
+        hasVehicle: false,
+        taskerDescription: null,
       },
       5: {
         id: 5,
         email: "cunder@asroma.com",
-        first_name: "Cengiz",
-        last_name: "Under",
-        zip_code: 94598,
-        is_rabbit: false,
-        hourly_rate: 50,
-        has_vehicle: true,
-        tasker_description: "I have 10 years of experience in moving stuff.",
-        user_task_ids: [],
-        tasker_task_ids: [2]
+        firstName: "Cengiz",
+        lastName: "Under",
+        zipCode: 94598,
+        isRabbit: false,
+        hourlyRate: 50,
+        hasVehicle: true,
+        taskerDescription: "I have 10 years of experience in moving stuff.",
       }
     },
     categories: {
@@ -74,10 +70,5 @@
   session: {
     currentUser: {
       id: 19,
-      first_name: "Didier",
-      last_name: "Drogba",
-      email: "ddrogba@gmail.com",
-      task_ids: [2]
-    }
   }
 }```
