@@ -1,5 +1,7 @@
 ## `users`
 
+* Includes both taskers and clients.
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`                 | integer   | not null, primary key      |
@@ -11,7 +13,7 @@
 | `session_token`      | string    | not null, indexed, unique  |
 | `created_at`         | datetime  | not null                   |
 | `updated_at`         | datetime  | not null                   |
-| `is_rabbit`          | boolean   | not null, default :false   |
+| `is_tasker`          | boolean   | not null, default :false   |
 | `hourly_rate`        | integer   |                            |
 | `has_vehicle`        | boolean   | default: false             |
 | `tasker_description` | text      |                            |
