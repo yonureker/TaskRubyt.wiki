@@ -2,10 +2,10 @@ Welcome to the TaskRubyt wiki!
 
 # Design Documents
 
-* [Schema] (https://github.com/yonureker/TaskRubyt/wiki/Schema)
-* [Sample State] (https://github.com/yonureker/TaskRubyt/wiki/Sample-State)
-* [Backend Routes] (https://github.com/yonureker/TaskRubyt/wiki/Backend-Routes
-* [Frontend Routes] (https://github.com/yonureker/TaskRubyt/wiki/Frontend-Routes
-* [MVP List] (https://github.com/yonureker/TaskRubyt/wiki/MVP-List
+* [Schema](https://github.com/yonureker/TaskRubyt/wiki/Schema)
+* [Sample State](https://github.com/yonureker/TaskRubyt/wiki/Sample-State)
+* [Backend Routes](https://github.com/yonureker/TaskRubyt/wiki/Backend-Routes
+* [Frontend Routes](https://github.com/yonureker/TaskRubyt/wiki/Frontend-Routes
+* [MVP List](https://github.com/yonureker/TaskRubyt/wiki/MVP-List
 
 
