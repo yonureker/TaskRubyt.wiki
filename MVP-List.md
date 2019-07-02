@@ -2,7 +2,7 @@ Welcome to TaskRubyt!
 
 TaskRubyt, a [TaskRabbit](https://www.taskrabbit.com) clone is a task management network that allows users to hire taskers to tackle their home projects.
 
-### 1. Hosting on Heroku (07/03/19)
+### 1. Hosting on Heroku (07/03/19, 0.5 day)
 
 ### 2. New account creation, login, and guest/demo login: (07/03/19, 2 days)
 * Users can sign up, login & logout
@@ -25,4 +25,4 @@ TaskRubyt, a [TaskRabbit](https://www.taskrabbit.com) clone is a task management
 * Users can see the details of the tasks.
 * Users can cancel a task.
 
-### 7. Production README
+### 7. Production README (07/12/19 0.5 day)
