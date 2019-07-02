@@ -19,9 +19,3 @@ The following routes, defined in App, will render components between NavBar and 
 * * `TaskSearch`
 * * `TasksIndex`
 
-* `/login` - login user
-* `/signup` - signup user
-* `/dashboard` - logged in homepage
-* `/task/new` - task details
-* `/task/pick_tasker` - tasker recommendations
-* `/task/confirm` - task confirmation
