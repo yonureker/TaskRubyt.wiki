@@ -1,4 +1,4 @@
-Welcome to the [TaskRubyt]() wiki!
+Welcome to the [TaskRubyt](http://) wiki!
 
 # Design Documents
 
