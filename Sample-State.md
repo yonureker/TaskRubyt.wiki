@@ -68,6 +68,6 @@
     login: ["Incorrect username/password combination"],
   },
   session: {
-    currentUserId: 19
+    id: 19
   }
 }
