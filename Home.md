@@ -1,4 +1,4 @@
-Welcome to the [TaskRubyt](http://https://taskrubyt.herokuapp.com/) wiki!
+Welcome to the [TaskRubyt](https://taskrubyt.herokuapp.com/) wiki!
 
 # Design Documents
 
